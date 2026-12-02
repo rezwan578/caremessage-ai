@@ -1,10 +1,12 @@
 # CareMessage AI
 
-**Explainable machine learning and LLM-assisted healthcare decision support**
+**Explainable machine learning and feature-guided generative AI for healthcare decision support**
 
-CareMessage AI is a Streamlit prototype developed as a team project for CMT501 at Cardiff University. It combines a trained LightGBM model, appointment-risk prioritisation, patient-level model explanations and Gemini-assisted reminder drafting into a staff-facing workflow for managing potential appointment non-attendance.
+CareMessage AI is an AI-enabled decision-support prototype designed to address appointment non-attendance and healthcare capacity challenges. It integrates LightGBM-based risk prediction, patient-level feature explainability and context-aware LLM-generated reminders within a human-in-the-loop workflow.
 
-The emphasis is on integrating predictive and generative AI into a usable decision-support system, not on claiming a novel model architecture or demonstrated clinical effectiveness.
+Rather than generating generic appointment reminders, the system translates the strongest eligible model-derived risk contributor into a supportive communication strategy through conditional prompt engineering. This connects predictive analytics with personalised patient outreach while retaining staff oversight and review.
+
+Developed collaboratively as part of the MSc Data Science and Analytics programme at Cardiff University (CMT501 Team Project), the project was motivated by the persistent challenge of missed appointments across UK healthcare services.
 
 ## Motivation: missed appointments in UK healthcare
 
@@ -24,14 +26,14 @@ The UK healthcare problem motivates the design; the underlying training data ori
 
 - **Predict:** Run the original trained LightGBM model on upcoming appointments, using the saved feature schema, categorical alignment and decision threshold.
 - **Prioritise:** Rank flagged appointments by estimated no-show probability and explore risk distributions using interactive controls and visualisations.
-- **Explain:** Extract the strongest positive patient-level feature contribution from LightGBM. Contributions are associations with model output, not causal explanations.
-- **Generate:** Construct a staff-facing rationale locally and use the Gemini API to draft a supportive appointment reminder. Prompt instructions discourage disclosure of risk scores and contributing features in patient-facing text.
+- **Explain:** Extract the strongest eligible positive patient-level feature contribution from LightGBM, excluding selected calendar features. Contributions describe model behaviour, not causal explanations of non-attendance.
+- **Generate:** Map the selected model contributor to a supportive communication strategy, combine it with appointment context and use Gemini to draft a personalised reminder. The staff-facing rationale is constructed locally; patient-facing prompt instructions discourage disclosure of risk scores and contributing features.
 - **Review:** Allow staff to review and edit drafts. The prototype does not send SMS messages.
 - **Illustrate monitoring:** Demonstrate follow-up, performance and subgroup-monitoring interfaces with simulated records.
 
 ## Application demonstration
 
-The following screenshots show the original application running locally. Appointment and patient identifiers and selected appointment details have been obscured in the individual-record views for portfolio presentation. The inference records are demonstration inputs, while the follow-up and subgroup-monitoring records are simulated.
+The following screenshots show the original application running locally. Appointment and patient identifiers and selected appointment details have been obscured in individual-record views to minimise unnecessary disclosure in the portfolio. The inference records are dataset-derived demonstration inputs, while follow-up and subgroup-monitoring records are simulated. Screenshot masking is a presentation precaution, not a claim of dataset anonymisation.
 
 ### 1. Risk prediction and prioritisation
 
@@ -45,11 +47,30 @@ Staff can run the trained model, search and filter flagged appointments by speci
 
 The explanation screen presents the model score and the strongest positive feature contribution. A contribution is not evidence of why a patient will miss an appointment.
 
-### 3. LLM-assisted communication and human review
+### 3. Feature-guided personalised communication and human review
 
 ![Staff rationale and editable Gemini reminder draft](assets/ai_message_generation.png)
 
-The workflow separates the staff-facing rationale from the patient-facing reminder. Staff can review, edit and approve the draft; approval does not transmit an SMS. The external Gemini API receives limited appointment context, not a full patient record. This is a demonstration, not a guarantee of privacy compliance.
+The reminder-generation pipeline connects explainable machine learning to generative AI through a deterministic **feature-to-prompt mapping layer**. For each flagged appointment, LightGBM's `pred_contrib=True` output is used to select the strongest positive contribution among eligible features (excluding the base value and selected calendar features). The selected feature is passed to `explanation_message.py`, where a rule-based function translates it into an appropriate communication focus.
+
+| Model-derived contributor | Communication strategy |
+| --- | --- |
+| Waiting period | Ask whether an appointment booked some time ago still suits the patient and offer rescheduling. |
+| Appointment timing | Make confirmation and rearrangement straightforward. |
+| Weather-related factors | Offer general travel or attendance support without mentioning the weather or assuming difficulties. |
+| Companion requirement | Invite the patient to contact the clinic if assistance is needed. |
+| Disability | Offer general accessibility or attendance support without disclosing disability. |
+| Clinical specialty | Clearly identify the specialty and facilitate confirmation or rescheduling. |
+| Age or gender | Use a neutral reminder rather than personalising based on demographic predictors. |
+| Other or no eligible positive contributor | Default to a supportive reminder that makes confirmation and rearrangement easy. |
+
+The communication focus is combined with the appointment specialty, date and time in the Gemini prompt. The external API does not receive the patient identifier, date of birth, numerical risk score, raw top-feature value or full appointment record. Personalisation is based on a derived communication strategy, not the patient's identity.
+
+For example, a long waiting period leads to a reminder asking whether the appointment still suits the patient because it was booked some time ago. It does not need to reveal the estimated no-show probability or the numerical waiting-period value.
+
+The staff-facing rationale is generated locally from the risk category and feature explanation, independently of the LLM. Although the original UI labels this as AI-generated, the Gemini API generates only the patient-facing reminder. Prompt instructions request a concise (maximum 400 characters), empathetic and non-judgemental message without mentioning model predictions or contributing factors. These are prompt-level safeguards, not guarantees; the character limit and semantic safety of the output are not independently enforced.
+
+Staff can review, edit and approve the generated draft. Approval does not transmit an SMS. This feature demonstrates how predictive model explanations can inform tailored communication without treating model associations as confirmed causes of patient behaviour.
 
 <details>
 <summary>Additional interface screenshots — home, follow-up and subgroup monitoring</summary>
@@ -83,8 +104,13 @@ flowchart TD
     B --> C
     C --> D[Risk threshold and feature contributions]
     D --> E[Ranked worklist and risk dashboard]
-    E --> F[Local staff explanation and Gemini reminder draft]
-    F --> G[Staff review and editing]
+    E --> F[Selected appointment and top eligible feature]
+    F --> J[Local staff rationale]
+    F --> K[Rule-based feature-to-prompt mapping]
+    K --> L[Appointment context and communication focus]
+    L --> N[Gemini reminder generation]
+    J --> G[Staff review and editing]
+    N --> G
     G -. Planned workflow .-> H[Follow-up and monitoring demos]
     I[Mock historical and follow-up records] --> H
 ```
@@ -96,7 +122,7 @@ flowchart TD
 | Predictive modelling | LightGBM, scikit-learn, NumPy |
 | Data preprocessing | Python, pandas |
 | Explainability | LightGBM feature contributions (`pred_contrib=True`) |
-| Generative AI | Google Gemini API, Google Gen AI SDK |
+| Generative AI | Google Gemini API, Google Gen AI SDK, rule-based feature-guided prompt engineering |
 | User interface | Streamlit, Plotly, Altair |
 | Model persistence | joblib |
 
@@ -109,7 +135,7 @@ The original model and inference pipeline use data derived from Salazar (2023), 
 
 | File | Purpose |
 | --- | --- |
-| `data/upcoming_appointments_200.csv` | 200 dataset-derived inference inputs; no attendance target is included. Held-out test-set membership has not been verified. Kept local by default pending privacy review. |
+| `data/upcoming_appointments_200.csv` | Contains 200 appointment records derived from the publicly available Medical Appointments No-Show dataset, used for model inference and risk prioritisation. Attendance outcomes are excluded, and held-out test-set membership has not been independently verified. |
 | `data/no_show_risk_results.csv` | Generated on demand; contains threshold-filtered predictions and feature-level explanations. Not committed. |
 | `data/Past_records.csv` | Simulated historical outcomes for the performance and subgroup-monitoring interfaces. |
 | `data/Follow_up_page_records.csv` | Mock records for demonstrating the proposed follow-up workflow. |
@@ -133,13 +159,13 @@ On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.p
 
 Open http://localhost:8501. For a local demo, sign in using `nurse1` / `carepass1`. These are intentionally public demonstration credentials, not production authentication.
 
-The inference input `data/upcoming_appointments_200.csv` must be available locally to run predictions. The original project owner has this file in the local release bundle; it is excluded from Git by default until its privacy and redistribution status is reviewed. A public clone without this input will not support the full workflow. Use only authorised, schema-compatible inputs and trusted model artifacts; joblib/pickle deserialisation is unsafe for untrusted files.
+The repository includes `data/upcoming_appointments_200.csv`, containing 200 dataset-derived appointment records for demonstrating the original model’s inference pipeline. Open the No-show Risk page and run predictions to generate risk scores and patient-level feature contributions. Use only authorised, appropriately de-identified, schema-compatible data and trusted model artifacts; joblib/pickle deserialisation is unsafe for untrusted files. Public availability and the source licence do not by themselves establish that derived health records are anonymous.
 
 ### Optional Gemini configuration
 
 Copy `.streamlit/secrets.example.toml` to `.streamlit/secrets.toml` and supply your own API key and a Gemini model supported by your account and the original SDK configuration. Do not commit the real secrets file. Alternatively set `GEMINI_API_KEY` and `GEMINI_MODEL` as environment variables.
 
-The external API receives appointment specialty, date, time and a derived communication focus. The system is **not** a private/local LLM deployment and should not be used with identifiable or unauthorised patient information. Use fictional or appropriately de-identified records for live API demonstrations.
+The external API receives appointment specialty, date, time and a derived communication focus. The original interface’s information-sharing text describes inputs to the local generator; the actual API prompt is narrower, as described above. The system is **not** a private/local LLM deployment and should not be used with identifiable or unauthorised patient information. Use fictional or appropriately de-identified records for live API demonstrations.
 
 ## Repository structure
 
@@ -155,7 +181,7 @@ caremessage-ai/
 ├── no_show_risk_controls.py     # Filtering and prioritisation controls
 ├── no_show_risk_visuals.py      # Interactive risk analytics
 ├── explanation_message.py       # Staff rationale and Gemini integration
-├── data/                        # Local inference and mock records
+├── data/                        # Inference inputs and mock records
 ├── ml_models/                   # Original model artifact
 ├── assets/                      # Screenshots of the running application
 ├── wireframes/                  # Original team design wireframes
@@ -172,7 +198,7 @@ This is an educational prototype. In the original implementation, follow-up subm
 
 ## My contribution and team attribution
 
-Developed collaboratively for Cardiff University’s CMT501 Team Project. My primary contributions were the machine learning pipeline, appointment data preparation, no-show risk workflow and integration of Gemini-assisted reminder drafting, together with navigation and project documentation contributions. The broader interface, authentication and monitoring workflow reflect collaborative team development.
+Developed collaboratively for Cardiff University’s CMT501 Team Project. My primary contributions were the machine learning pipeline, appointment data preparation, no-show risk workflow and integration of feature-guided Gemini reminder drafting, together with navigation and project documentation contributions. The broader interface, authentication and monitoring workflow reflect collaborative team development.
 
 This portfolio release preserves the team's original application code. Public redistribution of the code, model and design assets is subject to team and university permissions. No open-source software licence is asserted here.
 
