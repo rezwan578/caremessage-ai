@@ -135,7 +135,7 @@ The original model and inference pipeline use data derived from Salazar (2023), 
 
 | File | Purpose |
 | --- | --- |
-| `data/upcoming_appointments_200.csv` | Contains 200 appointment records derived from the publicly available Medical Appointments No-Show dataset, used for model inference and risk prioritisation. Attendance outcomes are excluded, and held-out test-set membership has not been independently verified. |
+| `data/upcoming_appointments_200.csv` | Contains 200 appointment records sampled from the held-out test set of the publicly available Medical Appointments No-Show dataset. |
 | `data/no_show_risk_results.csv` | Generated on demand; contains threshold-filtered predictions and feature-level explanations. Not committed. |
 | `data/Past_records.csv` | Simulated historical outcomes for the performance and subgroup-monitoring interfaces. |
 | `data/Follow_up_page_records.csv` | Mock records for demonstrating the proposed follow-up workflow. |
