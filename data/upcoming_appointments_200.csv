@@ -1,0 +1,201 @@
+appointment_id,demo_patient_id,specialty,appointment_time,gender,appointment_date,disability,date_of_birth,entry_service_date,appointment_month,appointment_year,appointment_shift,age,under_12_years_old,over_60_years_old,patient_needs_companion,average_temp_day,average_rain_day,max_temp_day,max_rain_day,rainy_day_before,storm_day_before,rain_intensity,heat_intensity
+APT-025406,PAT-025406,psychotherapy,18:15,M,2026/8/6,intellectual,2023/11/26,2026/3/14,june,2026,afternoon,9,1,0,1,12.54,0.05,15.3,0.8,1,1,no_rain,cold
+APT-043100,PAT-043100,physiotherapy,14:40,F,2026/8/26,motor,1958/10/13,2026/3/18,july,2026,afternoon,74,0,1,1,16.85,0,21.5,0,1,1,no_rain,cold
+APT-043115,PAT-043115,speech therapy,17:25,M,2026/8/26,motor,2015/4/10,2025/12/10,july,2026,afternoon,17,0,0,0,16.85,0,21.5,0,1,1,no_rain,cold
+APT-038012,PAT-038012,speech therapy,17:20,M,2026/8/29,intellectual,2019/7/14,2026/3/14,july,2026,afternoon,13,0,0,0,17.51,1.45,19.6,8,1,1,moderate,cold
+APT-037991,PAT-037991,pedagogo,15:30,M,2026/8/29,intellectual,2018/5/20,2026/7/1,july,2026,afternoon,14,0,0,0,17.51,1.45,19.6,8,1,1,moderate,cold
+APT-038037,PAT-038037,psychotherapy,9:10,M,2026/8/29,intellectual,2023/3/19,2025/11/29,july,2026,morning,9,1,0,1,17.51,1.45,19.6,8,1,1,moderate,cold
+APT-036646,PAT-036646,speech therapy,11:20,F,2026/8/30,motor,2026/3/29,2026/8/5,july,2026,morning,6,1,0,1,18.84,0.14,22.8,1.6,1,1,weak,mild
+APT-029927,PAT-029927,pedagogo,15:30,M,2026/9/3,intellectual,2019/5/18,2026/7/8,july,2026,afternoon,13,0,0,0,11.61,0,16.4,0,1,1,no_rain,cold
+APT-017368,PAT-017368,psychotherapy,10:30,F,2026/9/10,intellectual,2014/4/22,2025/7/26,july,2026,morning,18,0,0,0,17.48,0,22.1,0,1,1,no_rain,mild
+APT-013829,PAT-013829,psychotherapy,9:10,M,2026/9/12,intellectual,2023/4/13,2026/1/14,july,2026,morning,9,1,0,1,12.05,0,17.4,0,1,1,no_rain,cold
+APT-049440,PAT-049440,physiotherapy,9:30,F,2026/9/16,motor,2024/10/21,2025/11/22,aug,2026,morning,8,1,0,1,19.93,0,26.9,0,1,1,no_rain,mild
+APT-043084,PAT-043084,occupational therapy,11:20,M,2026/9/26,intellectual,2023/5/24,2026/8/5,aug,2026,morning,9,1,0,1,13.77,0.01,20.8,0.2,1,1,no_rain,cold
+APT-041468,PAT-041468,psychotherapy,13:00,F,2026/9/27,motor,2001/12/5,2026/3/18,aug,2026,afternoon,31,0,0,0,13.21,0.01,20.8,0.2,1,1,no_rain,cold
+APT-036555,PAT-036555,pedagogo,16:35,M,2026/9/30,motor,2015/4/10,2025/12/10,aug,2026,afternoon,17,0,0,0,16.38,0.41,20.2,5.2,1,1,moderate,cold
+APT-021997,PAT-021997,psychotherapy,18:15,M,2026/10/8,motor,1994/10/22,2026/3/18,aug,2026,afternoon,38,0,0,0,11.6,0.01,20.8,0.2,1,1,no_rain,cold
+APT-018962,PAT-018962,psychotherapy,9:10,M,2026/10/10,intellectual,2023/3/19,2025/11/29,aug,2026,morning,9,1,0,1,17.95,0,23.1,0,1,1,no_rain,mild
+APT-017312,PAT-017312,psychotherapy,18:15,M,2026/10/11,intellectual,2021/8/5,2025/8/6,aug,2026,afternoon,11,1,0,1,17.1,0,19.6,0,1,1,no_rain,cold
+APT-048852,PAT-048852,occupational therapy,8:20,M,2026/10/18,motor,2019/9/27,2026/7/28,sept,2026,morning,13,0,0,0,17.81,0,21.2,0,1,1,no_rain,cold
+APT-045944,PAT-045944,pedagogo,13:00,F,2026/10/25,intellectual,2021/11/12,2026/8/12,sept,2026,afternoon,11,1,0,1,16.71,0,22.2,0,1,1,no_rain,mild
+APT-048422,PAT-048422,psychotherapy,13:00,F,2026/11/18,intellectual,2021/11/4,2026/8/5,oct,2026,afternoon,11,1,0,1,17.38,0.23,19.9,1.4,1,1,weak,cold
+APT-048031,PAT-048031,pedagogo,17:25,M,2026/11/19,intellectual,2018/10/12,2026/9/30,oct,2026,afternoon,14,0,0,0,18.07,0.02,22.4,0.2,1,1,no_rain,mild
+APT-047999,PAT-047999,speech therapy,13:00,M,2026/11/19,intellectual,2022/10/3,2026/3/25,oct,2026,afternoon,10,1,0,1,18.07,0.02,22.4,0.2,1,1,no_rain,mild
+APT-047519,PAT-047519,speech therapy,15:30,M,2026/11/20,intellectual,2015/11/12,2025/12/6,oct,2026,afternoon,17,0,0,0,17.56,0.01,20.7,0.2,1,1,no_rain,cold
+APT-047170,PAT-047170,occupational therapy,8:20,F,2026/11/21,motor,2025/7/5,2025/11/22,oct,2026,morning,7,1,0,1,16.96,1.4,18.3,11.2,1,1,heavy,cold
+APT-046884,PAT-046884,occupational therapy,7:30,M,2026/11/22,motor,1971/7/27,2026/7/8,oct,2026,morning,61,0,1,1,17.18,0,21,0,1,1,no_rain,cold
+APT-046910,PAT-046910,psychotherapy,9:10,M,2026/11/22,intellectual,2017/11/21,2026/6/24,oct,2026,morning,15,0,0,0,17.18,0,21,0,1,1,no_rain,cold
+APT-026807,PAT-026807,physiotherapy,7:30,F,2026/12/5,motor,2025/7/5,2025/11/22,oct,2026,morning,7,1,0,1,23.6,0.41,32,7,1,1,moderate,warm
+APT-025163,PAT-025163,occupational therapy,8:20,M,2026/12/6,motor,1956/1/2,2026/10/10,oct,2026,morning,77,0,1,1,19.49,0.01,21.6,0.2,1,1,no_rain,cold
+APT-025155,PAT-025155,enf,7:30,F,2026/12/6,motor,1975/3/29,2026/11/4,oct,2026,morning,57,0,0,0,19.49,0.01,21.6,0.2,1,1,no_rain,cold
+APT-015260,PAT-015260,enf,11:20,M,2026/12/12,motor,2007/1/28,2026/8/26,oct,2026,morning,26,0,0,0,23.32,0.02,27.5,0.2,1,1,no_rain,warm
+APT-013677,PAT-013677,physiotherapy,7:00,M,2026/12/13,motor,1971/7/27,2026/7/8,oct,2026,morning,61,0,1,1,18.47,0,23.6,0,1,1,no_rain,mild
+APT-046350,PAT-046350,speech therapy,10:30,M,2026/12/24,intellectual,2015/5/24,2025/9/20,nov,2026,morning,17,0,0,0,23.17,0,26.9,0,1,1,no_rain,mild
+APT-046428,PAT-046428,speech therapy,16:30,M,2026/12/24,intellectual,2023/7/31,2026/7/1,nov,2026,afternoon,9,1,0,1,23.17,0,26.9,0,1,1,no_rain,mild
+APT-045869,PAT-045869,occupational therapy,13:50,F,2026/12/25,intellectual,2023/6/14,2026/6/27,nov,2026,afternoon,9,1,0,1,21.67,0.44,23,2.6,1,1,moderate,mild
+APT-045830,PAT-045830,speech therapy,8:20,M,2026/12/25,intellectual,2018/9/16,2026/7/4,nov,2026,morning,14,0,0,0,21.67,0.44,23,2.6,1,1,moderate,mild
+APT-042791,PAT-042791,psychotherapy,17:25,M,2026/12/27,intellectual,2023/2/1,2027/5/19,nov,2026,afternoon,10,1,0,1,22.77,0,28.4,0,1,1,no_rain,warm
+APT-023251,PAT-023251,physiotherapy,16:35,M,2027/1/7,motor,2011/2/1,2026/1/17,nov,2027,afternoon,22,0,0,0,21.22,0,23.6,0,1,1,no_rain,mild
+APT-018453,PAT-018453,psychotherapy,10:30,F,2027/1/10,intellectual,2022/9/27,2025/9/10,nov,2027,morning,10,1,0,1,20.27,0,22.5,0,1,1,no_rain,mild
+APT-013499,PAT-013499,physiotherapy,7:30,F,2027/1/13,motor,2025/8/31,2026/7/18,nov,2027,morning,7,1,0,1,24.65,1.55,31.9,17.8,1,1,heavy,warm
+APT-048725,PAT-048725,physiotherapy,9:10,M,2027/1/17,motor,1970/10/14,2026/7/18,dec,2027,morning,62,0,1,1,20.91,0.25,23.6,1.6,1,1,weak,mild
+APT-048706,PAT-048706,speech therapy,15:40,F,2027/1/17,intellectual,2022/1/29,2026/7/15,dec,2027,afternoon,11,1,0,1,20.91,0.25,23.6,1.6,1,1,weak,mild
+APT-047104,PAT-047104,speech therapy,16:30,M,2027/1/21,intellectual,2023/7/31,2026/7/1,dec,2027,afternoon,9,1,0,1,21.44,0,29.7,0,1,1,no_rain,warm
+APT-034629,PAT-034629,speech therapy,8:20,M,2027/1/31,intellectual,2017/11/21,2026/6/24,dec,2027,morning,15,0,0,0,19.41,0.11,22.7,1.4,1,1,weak,mild
+APT-018795,PAT-018795,psychotherapy,15:30,M,2027/3/12,intellectual,2015/9/24,2026/6/24,jan,2027,afternoon,17,0,0,0,25.51,0.18,31.3,2.4,1,1,weak,warm
+APT-017141,PAT-017141,physiotherapy,9:40,F,2027/3/13,motor,1969/5/9,2026/12/23,jan,2027,morning,63,0,1,1,24.82,0.96,29.3,19.2,1,1,heavy,warm
+APT-015365,PAT-015365,psychotherapy,7:30,F,2027/3/14,motor,2017/11/24,2026/8/8,jan,2027,morning,15,0,0,0,23.05,0.19,26.7,4.4,1,1,moderate,mild
+APT-007987,PAT-007987,psychotherapy,13:50,M,2027/3/18,intellectual,2022/8/25,2026/9/19,jan,2027,afternoon,10,1,0,1,22.86,2.38,24.4,10,1,1,moderate,mild
+APT-007979,PAT-007979,psychotherapy,13:00,M,2027/3/18,intellectual,2023/12/6,2026/7/29,jan,2027,afternoon,9,1,0,1,22.86,2.38,24.4,10,1,1,moderate,mild
+APT-033003,PAT-033003,psychotherapy,9:10,M,2027/4/4,intellectual,2020/6/20,2024/11/6,feb,2027,morning,12,1,0,1,25.99,0,30.6,0,1,1,no_rain,warm
+APT-037450,PAT-037450,pedagogo,15:30,M,2027/4/29,intellectual,2017/9/5,2026/3/11,mar,2027,afternoon,15,0,0,0,22.18,0,26.9,0,1,1,no_rain,mild
+APT-037504,PAT-037504,psychotherapy,9:40,M,2027/4/29,intellectual,2018/2/1,2026/8/26,mar,2027,morning,15,0,0,0,22.18,0,26.9,0,1,1,no_rain,mild
+APT-035965,PAT-035965,speech therapy,13:50,M,2027/4/30,intellectual,2023/11/26,2026/3/14,mar,2027,afternoon,9,1,0,1,22.84,0.22,25.8,2,1,1,weak,mild
+APT-034433,PAT-034433,psychotherapy,13:00,M,2027/5/1,intellectual,2021/1/22,2026/11/21,mar,2027,afternoon,12,1,0,1,24.99,0.11,28.7,1.2,1,1,weak,warm
+APT-013165,PAT-013165,psychotherapy,15:30,F,2027/5/13,intellectual,2021/6/3,2026/9/16,mar,2027,afternoon,11,1,0,1,21.55,0.73,25.3,5.6,1,1,moderate,mild
+APT-006718,PAT-006718,psychotherapy,18:15,M,2027/5/20,intellectual,2023/9/25,2026/12/12,april,2027,afternoon,9,1,0,1,22.84,0.14,27.5,2.4,1,1,weak,warm
+APT-004229,PAT-004229,speech therapy,11:40,M,2027/5/22,intellectual,2020/12/19,2026/9/12,april,2027,morning,12,1,0,1,22.4,0.01,25.7,0.2,1,1,no_rain,mild
+APT-043976,PAT-043976,speech therapy,9:10,M,2027/5/26,intellectual,2023/3/27,2026/8/12,april,2027,morning,9,1,0,1,24.1,0.14,26.9,2.2,1,1,weak,mild
+APT-040820,PAT-040820,enf,8:20,M,2027/5/28,motor,1995/11/2,2026/9/30,april,2027,morning,37,0,0,0,21.6,0,25.4,0,1,1,no_rain,mild
+APT-032831,PAT-032831,occupational therapy,10:30,M,2027/6/2,motor,2018/5/6,2026/11/14,april,2027,morning,14,0,0,0,21.13,0,23.6,0,1,1,no_rain,mild
+APT-032748,PAT-032748,physiotherapy,16:35,M,2027/6/2,intellectual,2017/7/30,2027/4/21,april,2027,afternoon,15,0,0,0,21.13,0,23.6,0,1,1,no_rain,mild
+APT-018177,PAT-018177,pedagogo,13:00,M,2027/6/10,intellectual,2015/11/18,2027/1/9,april,2027,afternoon,17,0,0,0,21.38,0.06,23.9,0.6,1,1,no_rain,mild
+APT-014721,PAT-014721,pedagogo,13:00,M,2027/6/12,intellectual,2021/1/22,2026/11/21,april,2027,afternoon,12,1,0,1,17.07,0,22.4,0,1,1,no_rain,mild
+APT-013076,PAT-013076,occupational therapy,15:30,F,2027/6/13,intellectual,2023/11/26,2026/9/2,april,2027,afternoon,9,1,0,1,14.8,0,22.5,0,1,1,no_rain,mild
+APT-010052,PAT-010052,occupational therapy,13:00,F,2027/6/18,intellectual,2022/3/2,2026/6/27,may,2027,afternoon,10,1,0,1,20.06,0.14,24.5,1.6,1,1,weak,mild
+APT-010082,PAT-010082,speech therapy,15:30,M,2027/6/18,intellectual,2015/3/20,2026/7/8,may,2027,afternoon,17,0,0,0,20.06,0.14,24.5,1.6,1,1,weak,mild
+APT-000605,PAT-000605,physiotherapy,9:40,F,2027/6/24,intellectual,2015/7/28,2027/5/19,may,2027,morning,17,0,0,0,20.95,0,26.7,0,1,1,no_rain,mild
+APT-042292,PAT-042292,pedagogo,15:30,M,2027/6/26,intellectual,2019/6/3,2026/6/15,may,2027,afternoon,13,0,0,0,18.92,0,20.8,0,1,1,no_rain,cold
+APT-029119,PAT-029119,occupational therapy,16:35,M,2027/7/4,intellectual,2019/12/5,2026/8/5,may,2027,afternoon,13,0,0,0,19.03,2.25,20.5,8.4,1,1,moderate,cold
+APT-027634,PAT-027634,speech therapy,11:20,F,2027/7/18,intellectual,2016/12/12,2026/11/21,june,2027,morning,16,0,0,0,17.6,0,22.9,0,1,1,no_rain,mild
+APT-035639,PAT-035639,psychotherapy,9:10,M,2027/7/31,intellectual,2021/2/11,2027/5/12,june,2027,morning,11,1,0,1,18.43,0,23.5,0,1,1,no_rain,mild
+APT-030667,PAT-030667,occupational therapy,7:30,M,2027/8/3,intellectual,2016/9/24,2026/8/19,june,2027,morning,16,0,0,0,19.47,0.02,27.8,0.2,1,1,no_rain,warm
+APT-024371,PAT-024371,enf,9:10,M,2026/8/6,motor,1970/9/24,2026/7/14,june,2026,morning,61,0,1,1,14.7,0,18.1,0,1,1,no_rain,cold
+APT-016135,PAT-016135,speech therapy,9:10,M,2026/8/11,intellectual,2017/6/1,2025/10/14,june,2026,morning,14,0,0,0,16.3,0.01,22.6,0.2,1,1,no_rain,mild
+APT-012778,PAT-012778,speech therapy,9:10,M,2026/8/13,intellectual,2020/12/8,2026/4/21,june,2026,morning,11,1,0,1,18.79,0.01,25.5,0.2,1,1,no_rain,mild
+APT-002649,PAT-002649,psychotherapy,9:10,M,2026/8/22,intellectual,2015/9/18,2026/1/20,july,2026,morning,16,0,0,0,17.61,0.01,21.8,0.2,1,1,no_rain,cold
+APT-040388,PAT-040388,occupational therapy,9:10,M,2026/8/27,intellectual,2023/8/26,2025/8/5,july,2026,morning,8,1,0,1,17.4,0.01,20.5,0.2,1,1,no_rain,cold
+APT-038546,PAT-038546,psychotherapy,14:40,M,2026/8/28,intellectual,2018/8/1,2026/5/12,july,2026,afternoon,13,0,0,0,17.08,0.01,22.4,0.2,1,1,no_rain,mild
+APT-037026,PAT-037026,occupational therapy,9:10,F,2026/8/29,intellectual,2018/10/6,2026/4/7,july,2026,morning,13,0,0,0,18.66,0,23.2,0,1,1,no_rain,mild
+APT-017788,PAT-017788,speech therapy,16:35,M,2026/9/9,intellectual,2023/2/22,2025/11/14,july,2026,afternoon,8,1,0,1,19.78,0,29.1,0,1,1,no_rain,warm
+APT-012598,PAT-012598,speech therapy,16:35,M,2026/9/12,motor,2002/12/12,2025/7/8,july,2026,afternoon,29,0,0,0,17.3,0.01,22.9,0.2,1,1,no_rain,mild
+APT-012615,PAT-012615,psychotherapy,14:40,F,2026/9/12,intellectual,2024/5/18,2025/12/23,july,2026,afternoon,7,1,0,1,17.3,0.01,22.9,0.2,1,1,no_rain,mild
+APT-027381,PAT-027381,occupational therapy,9:10,M,2026/9/17,intellectual,2023/8/26,2025/8/5,aug,2026,morning,8,1,0,1,19.77,0,26.9,0,1,1,no_rain,mild
+APT-006183,PAT-006183,occupational therapy,14:40,M,2026/9/19,intellectual,2023/1/28,2025/8/19,aug,2026,afternoon,9,1,0,1,16.75,0,21.6,0,1,1,no_rain,cold
+APT-002507,PAT-002507,psychotherapy,13:00,M,2026/9/22,intellectual,2021/5/27,2026/4/28,aug,2026,afternoon,10,1,0,1,16.69,0,22.2,0,1,1,no_rain,mild
+APT-000262,PAT-000262,psychotherapy,18:15,M,2026/9/24,intellectual,2016/7/30,2026/4/21,aug,2026,afternoon,15,0,0,0,18.41,0.01,25.7,0.2,1,1,no_rain,mild
+APT-000291,PAT-000291,occupational therapy,9:10,M,2026/9/24,intellectual,2023/8/26,2025/8/5,aug,2026,morning,8,1,0,1,18.41,0.01,25.7,0.2,1,1,no_rain,mild
+APT-036868,PAT-036868,occupational therapy,15:30,F,2026/9/29,intellectual,2022/11/26,2025/9/2,aug,2026,afternoon,9,1,0,1,18.82,0.02,22.6,0.2,1,1,no_rain,mild
+APT-032068,PAT-032068,physiotherapy,11:20,M,2026/10/2,motor,1999/7/31,2026/9/1,aug,2026,morning,32,0,0,0,16.32,0.01,21.8,0.2,1,1,no_rain,cold
+APT-032065,PAT-032065,physiotherapy,8:20,M,2026/10/2,motor,2006/4/28,2025/10/10,aug,2026,morning,25,0,0,0,16.32,0.01,21.8,0.2,1,1,no_rain,cold
+APT-019396,PAT-019396,physiotherapy,7:30,M,2026/10/9,motor,1972/10/26,2026/7/21,aug,2026,morning,59,0,0,0,18.19,0.03,23.2,0.2,1,1,no_rain,mild
+APT-019419,PAT-019419,speech therapy,11:20,M,2026/10/9,intellectual,2022/7/26,2026/4/28,aug,2026,morning,9,1,0,1,18.19,0.03,23.2,0.2,1,1,no_rain,mild
+APT-010845,PAT-010845,psychotherapy,8:00,F,2026/10/14,intellectual,2023/4/18,2026/5/19,aug,2026,morning,8,1,0,1,19.92,0,24.7,0,1,1,no_rain,mild
+APT-008480,PAT-008480,occupational therapy,16:35,M,2026/10/15,intellectual,2016/7/30,2026/4/21,aug,2026,afternoon,15,0,0,0,21.47,0,29.8,0,1,1,no_rain,warm
+APT-044667,PAT-044667,psychotherapy,13:50,M,2026/10/17,intellectual,2018/9/15,2026/4/21,sept,2026,afternoon,13,0,0,0,18.11,0.06,21,1,1,1,no_rain,cold
+APT-004765,PAT-004765,psychotherapy,11:40,M,2026/10/21,motor,1948/5/24,2026/9/1,sept,2026,morning,83,0,1,1,20.59,0,27.4,0,1,1,no_rain,warm
+APT-001209,PAT-001209,speech therapy,15:30,M,2026/10/24,intellectual,2023/1/28,2025/8/19,sept,2026,afternoon,9,1,0,1,20.44,0,24.2,0,1,1,no_rain,mild
+APT-041743,PAT-041743,speech therapy,11:20,M,2026/10/27,intellectual,2017/6/1,2025/10/14,sept,2026,morning,14,0,0,0,21.88,0,27.5,0,1,1,no_rain,warm
+APT-040008,PAT-040008,speech therapy,14:40,M,2026/10/28,intellectual,2021/8/25,2025/9/19,sept,2026,afternoon,10,1,0,1,21.3,0,25.1,0,1,1,no_rain,mild
+APT-030155,PAT-030155,occupational therapy,11:20,M,2026/11/3,intellectual,2017/6/1,2025/10/14,sept,2026,morning,14,0,0,0,20.36,0,23.1,0,1,1,no_rain,mild
+APT-030151,PAT-030151,occupational therapy,9:10,M,2026/11/3,intellectual,2015/9/18,2026/1/20,sept,2026,morning,16,0,0,0,20.36,0,23.1,0,1,1,no_rain,mild
+APT-010625,PAT-010625,psychotherapy,13:00,M,2026/11/18,intellectual,2020/6/24,2026/4/21,oct,2026,afternoon,11,1,0,1,19.9,0.03,25.1,0.6,1,1,no_rain,mild
+APT-007073,PAT-007073,psychotherapy,16:35,M,2026/11/19,intellectual,2023/1/27,2025/10/14,oct,2026,afternoon,9,1,0,1,18.27,0,26.3,0,1,1,no_rain,mild
+APT-004610,PAT-004610,pedagogo,17:25,M,2026/11/21,intellectual,2022/2/23,2026/8/25,oct,2026,afternoon,9,1,0,1,21.26,0.65,27.1,12,1,1,heavy,warm
+APT-039415,PAT-039415,psychotherapy,7:30,F,2027/1/28,motor,1970/9/26,2026/7/14,dec,2027,morning,61,0,1,1,21.52,0,26.5,0,1,1,no_rain,mild
+APT-039432,PAT-039432,speech therapy,10:30,M,2027/1/28,intellectual,2016/2/14,2026/9/22,dec,2027,morning,15,0,0,0,21.52,0,26.5,0,1,1,no_rain,mild
+APT-012093,PAT-012093,psychotherapy,10:30,F,2027/3/16,intellectual,2018/2/16,2026/12/1,jan,2027,morning,13,0,0,0,24.72,0.59,27.6,11.2,1,1,heavy,warm
+APT-009365,PAT-009365,speech therapy,9:40,F,2027/3/17,intellectual,2023/4/18,2026/5/19,jan,2027,morning,8,1,0,1,23.18,0.01,29.6,0.2,1,1,no_rain,warm
+APT-005549,PAT-005549,psychotherapy,9:10,M,2027/3/23,intellectual,2020/2/17,2026/9/8,feb,2027,morning,11,1,0,1,22.48,0,26.8,0,1,1,no_rain,mild
+APT-005544,PAT-005544,physiotherapy,9:10,M,2027/3/23,intellectual,2022/8/12,2026/5/19,feb,2027,morning,9,1,0,1,22.48,0,26.8,0,1,1,no_rain,mild
+APT-004291,PAT-004291,psychotherapy,8:50,M,2027/3/24,intellectual,2017/12/22,2026/9/8,feb,2027,morning,14,0,0,0,22.51,0.01,28.7,0.2,1,1,no_rain,warm
+APT-003178,PAT-003178,psychotherapy,7:30,M,2027/3/25,intellectual,2016/6/21,2026/12/15,feb,2027,morning,15,0,0,0,23.5,0,29.2,0,1,1,no_rain,warm
+APT-034463,PAT-034463,pedagogo,18:15,M,2027/4/3,intellectual,2026/7/1,2026/12/1,feb,2027,afternoon,5,1,0,1,22.08,0,26.3,0,1,1,no_rain,mild
+APT-023039,PAT-023039,psychotherapy,11:20,M,2027/4/9,motor,2012/9/8,2026/11/3,feb,2027,morning,19,0,0,0,24.51,0,29.2,0,1,1,no_rain,warm
+APT-021411,PAT-021411,pedagogo,18:15,M,2027/4/10,intellectual,2026/7/1,2026/12/1,feb,2027,afternoon,5,1,0,1,22.8,0,28.1,0,1,1,no_rain,warm
+APT-013262,PAT-013262,occupational therapy,11:20,M,2027/4/15,intellectual,2015/8/11,2024/8/2,feb,2027,morning,16,0,0,0,23.35,0.03,29.9,0.6,1,1,no_rain,warm
+APT-013374,PAT-013374,pedagogo,18:15,M,2027/4/15,intellectual,2019/3/14,2026/11/24,feb,2027,afternoon,12,1,0,1,23.35,0.03,29.9,0.6,1,1,no_rain,warm
+APT-040975,PAT-040975,psychotherapy,8:20,F,2027/4/27,intellectual,2021/4/28,2026/12/1,mar,2027,morning,10,1,0,1,24.88,0,26.9,0,1,1,no_rain,mild
+APT-024622,PAT-024622,speech therapy,8:20,M,2027/5/6,intellectual,2015/8/11,2024/8/2,mar,2027,morning,16,0,0,0,21.88,0,25.3,0,1,1,no_rain,mild
+APT-027857,PAT-027857,speech therapy,8:20,F,2027/5/18,intellectual,2021/2/2,2026/12/1,april,2027,morning,11,1,0,1,25.56,0,31.1,0,1,1,no_rain,warm
+APT-000739,PAT-000739,speech therapy,8:20,M,2027/5/25,intellectual,2017/6/7,2026/12/8,april,2027,morning,14,0,0,0,23.58,0.01,28.5,0.2,1,1,no_rain,warm
+APT-038930,PAT-038930,occupational therapy,13:00,M,2027/5/29,intellectual,2023/2/28,2025/10/3,april,2027,afternoon,8,1,0,1,23.5,0.01,29,0.2,1,1,no_rain,warm
+APT-045142,PAT-045142,enf,9:40,F,2027/6/16,motor,1961/8/18,2027/1/26,may,2027,morning,70,0,1,1,22.18,0,23.8,0,1,1,no_rain,mild
+APT-030722,PAT-030722,speech therapy,8:20,F,2027/7/3,motor,1985/8/2,2026/12/22,may,2027,morning,46,0,0,0,19.79,0.35,24.3,6.4,1,1,moderate,mild
+APT-030716,PAT-030716,speech therapy,7:30,M,2027/7/3,intellectual,2024/4/19,2026/12/15,may,2027,morning,7,1,0,1,19.79,0.35,24.3,6.4,1,1,moderate,mild
+APT-017995,PAT-017995,physiotherapy,8:20,M,2027/7/10,motor,1993/11/3,2027/1/19,may,2027,morning,38,0,0,0,15.43,0,20,0,1,1,no_rain,cold
+APT-005011,PAT-005011,occupational therapy,13:50,M,2027/7/21,intellectual,2023/7/6,1909/2/14,june,2027,afternoon,8,1,0,1,15.27,0.49,16.7,4.6,1,1,moderate,cold
+APT-003888,PAT-003888,pedagogo,13:50,M,2027/7/22,intellectual,2023/12/15,2026/11/24,june,2027,afternoon,8,1,0,1,14.44,0,20.5,0,1,1,no_rain,cold
+APT-003920,PAT-003920,pedagogo,18:15,M,2027/7/22,intellectual,2020/4/11,2027/1/19,june,2027,afternoon,11,1,0,1,14.44,0,20.5,0,1,1,no_rain,cold
+APT-002745,PAT-002745,pedagogo,13:15,M,2027/7/23,intellectual,2018/8/1,2026/5/12,june,2027,afternoon,13,0,0,0,12.21,0.1,15,1.4,1,1,weak,heavy_cold
+APT-037119,PAT-037119,speech therapy,13:50,F,2027/7/30,intellectual,2018/5/2,2026/12/22,june,2027,afternoon,13,0,0,0,11.91,0.02,16.6,0.4,1,1,no_rain,cold
+APT-016112,PAT-016112,psychotherapy,10:50,M,2026/8/11,intellectual,2018/5/7,2025/4/28,june,2026,morning,12,1,0,1,16.99,0.6,18.1,4.2,1,1,moderate,cold
+APT-013878,PAT-013878,speech therapy,13:50,M,2026/8/13,intellectual,2021/11/21,2025/1/27,june,2026,afternoon,9,1,0,1,17.92,0.01,23.7,0.2,1,1,no_rain,mild
+APT-044786,PAT-044786,speech therapy,9:40,M,2026/9/16,intellectual,2020/2/3,2025/12/1,aug,2026,morning,11,1,0,1,13.54,0,17.8,0,1,1,no_rain,cold
+APT-009780,PAT-009780,physiotherapy,9:40,F,2026/9/18,motor,2025/3/27,2025/12/22,aug,2026,morning,5,1,0,1,16.68,0.62,18.5,3.2,1,1,moderate,cold
+APT-001326,PAT-001326,psychotherapy,9:10,F,2026/9/23,intellectual,2017/2/16,2025/12/1,aug,2026,morning,13,0,0,0,15.91,0.12,21.2,2.4,1,1,weak,cold
+APT-036800,PAT-036800,physiotherapy,9:40,M,2026/9/29,intellectual,2021/11/27,2025/9/29,aug,2026,morning,9,1,0,1,16.12,0,23.7,0,1,1,no_rain,mild
+APT-020906,PAT-020906,physiotherapy,7:30,F,2026/10/8,motor,1970/8/30,2026/8/31,aug,2026,morning,60,0,1,1,16.64,0,23,0,1,1,no_rain,mild
+APT-028368,PAT-028368,psychotherapy,13:15,M,2026/11/17,intellectual,2021/9/4,2026/4/27,oct,2026,afternoon,9,1,0,1,22.02,0.08,26.3,1.4,1,1,weak,mild
+APT-034882,PAT-034882,physiotherapy,9:40,M,2026/12/1,intellectual,2021/11/8,2025/9/29,oct,2026,morning,9,1,0,1,19.34,0.18,21.2,1,1,1,no_rain,cold
+APT-020192,PAT-020192,psychotherapy,15:30,M,2026/12/9,intellectual,2023/2/15,2026/1/19,oct,2026,afternoon,7,1,0,1,19.45,0.28,21.2,1.6,1,1,weak,cold
+APT-020160,PAT-020160,speech therapy,11:20,F,2026/12/9,intellectual,2024/8/14,2026/8/10,oct,2026,morning,6,1,0,1,19.45,0.28,21.2,1.6,1,1,weak,cold
+APT-016921,PAT-016921,occupational therapy,15:30,M,2026/12/11,intellectual,2022/6/21,2026/1/26,oct,2026,afternoon,8,1,0,1,20.52,0.37,21.7,1.4,1,1,weak,cold
+APT-034725,PAT-034725,psychotherapy,15:30,M,2027/1/1,intellectual,2022/6/21,2026/1/26,nov,2027,afternoon,8,1,0,1,23.17,0,28.3,0,1,1,no_rain,warm
+APT-009025,PAT-009025,speech therapy,17:25,M,2027/1/15,intellectual,2024/4/30,2027/9/20,nov,2027,afternoon,6,1,0,1,23.08,0.38,28.6,6.8,1,1,moderate,warm
+APT-029339,PAT-029339,pedagogo,16:20,F,2027/4/6,intellectual,2021/9/7,2026/6/29,feb,2027,afternoon,9,1,0,1,24.75,0.72,31.7,17,1,1,heavy,warm
+APT-042545,PAT-042545,speech therapy,9:10,M,2027/4/26,intellectual,2016/3/12,2026/5/25,mar,2027,morning,14,0,0,0,23,0,26.8,0,1,1,no_rain,mild
+APT-014808,PAT-014808,psychotherapy,10:30,M,2027/5/12,intellectual,2017/8/15,2026/6/22,mar,2027,morning,13,0,0,0,21.73,0.01,24.2,0.2,1,1,no_rain,mild
+APT-035689,PAT-035689,speech therapy,8:40,M,2027/6/30,intellectual,2018/12/7,2026/8/3,may,2027,morning,12,1,0,1,19.22,0.06,22.5,0.6,1,1,no_rain,mild
+APT-034080,PAT-034080,physiotherapy,7:20,M,2027/7/1,intellectual,2016/9/13,2026/12/7,may,2027,morning,14,0,0,0,19.86,0.39,23.3,6,1,1,moderate,mild
+APT-008724,PAT-008724,psychotherapy,11:00,M,2027/7/15,intellectual,2019/12/8,2026/9/28,may,2027,morning,11,1,0,1,19.1,2.24,20.4,8.6,1,1,moderate,cold
+APT-042131,PAT-042131,psychotherapy,9:20,M,2027/7/27,intellectual,2017/12/2,2026/8/24,june,2027,morning,13,0,0,0,18.72,0.01,24.4,0.2,1,1,no_rain,mild
+APT-017927,PAT-017927,speech therapy,16:20,M,2026/8/10,intellectual,2021/11/29,2025/7/13,june,2026,afternoon,8,1,0,1,19.35,0.01,28,0.2,1,1,no_rain,warm
+APT-009874,PAT-009874,psychotherapy,7:20,M,2026/8/18,intellectual,2016/7/4,2025/10/12,july,2026,morning,13,0,0,0,16.11,0,18.3,0,1,1,no_rain,cold
+APT-006248,PAT-006248,psychotherapy,8:00,M,2026/8/19,intellectual,2016/8/15,2025/6/22,july,2026,morning,13,0,0,0,13.64,0.01,18.2,0.2,1,1,no_rain,cold
+APT-001525,PAT-001525,psychotherapy,14:40,F,2026/8/23,motor,1969/8/30,2025/8/31,july,2026,afternoon,60,0,1,1,10.69,0,19.5,0,1,1,no_rain,cold
+APT-025804,PAT-025804,physiotherapy,16:20,M,2026/10/5,intellectual,2017/9/28,2025/7/20,aug,2026,afternoon,12,1,0,1,13.42,0,15.7,0,1,1,no_rain,cold
+APT-008412,PAT-008412,occupational therapy,14:00,M,2026/10/15,intellectual,2023/4/3,2025/7/13,aug,2026,afternoon,6,1,0,1,19.38,0,24.9,0,1,1,no_rain,mild
+APT-008437,PAT-008437,psychotherapy,17:20,M,2026/10/15,motor,1990/5/19,2026/7/21,aug,2026,afternoon,39,0,0,0,19.38,0,24.9,0,1,1,no_rain,mild
+APT-041713,PAT-041713,psychotherapy,14:00,M,2026/10/27,intellectual,2018/2/6,2025/7/6,sept,2026,afternoon,12,1,0,1,19.09,0,26.1,0,1,1,no_rain,mild
+APT-039925,PAT-039925,psychotherapy,15:20,F,2026/10/28,motor,1942/2/18,2025/8/31,sept,2026,afternoon,87,0,1,1,19.33,0.04,24.1,1,1,1,no_rain,mild
+APT-020744,PAT-020744,physiotherapy,15:20,F,2026/11/8,intellectual,2015/1/20,2025/4/27,sept,2026,afternoon,15,0,0,0,15.07,0,19.7,0,1,1,no_rain,cold
+APT-037866,PAT-037866,speech therapy,10:20,M,2026/11/29,intellectual,2017/12/7,2025/8/3,oct,2026,morning,12,1,0,1,23.04,0.52,27.7,11.8,1,1,heavy,warm
+APT-033223,PAT-033223,physiotherapy,8:40,M,2026/12/2,intellectual,2015/9/14,2025/12/7,oct,2026,morning,14,0,0,0,21.89,0.11,24.5,0.8,1,1,no_rain,mild
+APT-031294,PAT-031294,speech therapy,8:40,M,2026/12/3,motor,2024/6/28,2026/1/4,oct,2026,morning,5,1,0,1,23.82,0.52,30.9,3.8,1,1,moderate,warm
+APT-040958,PAT-040958,psychotherapy,17:40,M,2027/4/28,intellectual,2021/12/24,2025/12/14,mar,2027,afternoon,8,1,0,1,23.8,0,29.7,0,1,1,no_rain,warm
+APT-034338,PAT-034338,occupational therapy,15:20,M,2027/5/2,intellectual,2021/2/25,2026/8/17,mar,2027,afternoon,8,1,0,1,24.92,0.12,30.1,2.6,1,1,moderate,warm
+APT-036468,PAT-036468,physiotherapy,13:10,M,2026/12/1,intellectual,2023/12/30,2026/3/28,oct,2026,afternoon,5,1,0,1,20.1,0,23.8,0,1,1,no_rain,mild
+APT-023291,PAT-023291,speech therapy,13:10,M,2026/12/8,intellectual,2023/12/30,2026/3/28,oct,2026,afternoon,5,1,0,1,21.68,0.29,23.9,2.4,1,1,weak,mild
+APT-033535,PAT-033535,physiotherapy,14:00,M,2027/4/5,motor,2003/4/5,2026/8/2,feb,2027,afternoon,25,0,0,0,24.35,0,29,0,1,1,no_rain,warm
+APT-023906,PAT-023906,psychotherapy,16:20,F,2027/4/10,motor,1960/8/30,2025/9/29,feb,2027,afternoon,68,0,1,1,25.62,0,30,0,1,1,no_rain,warm
+APT-048589,PAT-048589,occupational therapy,14:00,M,2027/4/19,intellectual,2019/6/8,2024/11/2,mar,2027,afternoon,9,1,0,1,25.12,0.91,29.8,12.4,1,1,heavy,warm
+APT-048240,PAT-048240,occupational therapy,15:20,M,2027/4/20,intellectual,2019/4/14,2025/9/29,mar,2027,afternoon,9,1,0,1,24.82,0.04,29,0.6,1,1,no_rain,warm
+APT-004139,PAT-004139,occupational therapy,16:20,M,2027/5/23,intellectual,2022/5/27,2026/4/27,april,2027,afternoon,6,1,0,1,22.03,0.36,25.6,2.4,1,1,weak,mild
+APT-002985,PAT-002985,physiotherapy,14:40,M,2027/5/24,motor,1960/11/25,2026/3/23,april,2027,afternoon,68,0,1,1,21.7,0.33,25.5,3.8,1,1,moderate,mild
+APT-001909,PAT-001909,physiotherapy,15:20,M,2027/5/25,motor,1980/3/11,2026/8/17,april,2027,afternoon,48,0,0,0,22.6,0.28,26.2,2.2,1,1,weak,mild
+APT-000683,PAT-000683,psychotherapy,14:00,F,2027/5/26,intellectual,2025/4/29,2025/10/6,april,2027,afternoon,3,1,0,1,23.13,0,27.9,0,1,1,no_rain,warm
+APT-040693,PAT-040693,psychotherapy,16:20,F,2027/5/29,motor,1960/8/30,2025/9/29,april,2027,afternoon,68,0,1,1,23.77,0,25.6,0,1,1,no_rain,mild
+APT-037283,PAT-037283,occupational therapy,13:20,M,2027/5/31,intellectual,2022/9/1,2025/10/13,april,2027,afternoon,6,1,0,1,22.33,0,24.7,0,1,1,no_rain,mild
+APT-029138,PAT-029138,physiotherapy,14:00,M,2027/6/5,motor,1965/11/28,2026/8/17,april,2027,afternoon,63,0,1,1,21.5,0.23,24.7,2,1,1,weak,mild
+APT-026152,PAT-026152,occupational therapy,14:40,M,2027/6/6,intellectual,2016/7/17,2026/8/24,april,2027,afternoon,12,1,0,1,21.61,0.32,24.6,7.6,1,1,moderate,mild
+APT-012948,PAT-012948,physiotherapy,14:00,M,2027/6/14,motor,2003/4/5,2026/8/2,april,2027,afternoon,25,0,0,0,19.67,0,23.9,0,1,1,no_rain,mild
+APT-011326,PAT-011326,physiotherapy,14:40,F,2027/6/15,motor,1989/5/26,2021/3/30,april,2027,afternoon,39,0,0,0,20,0,24,0,1,1,no_rain,mild
+APT-009959,PAT-009959,speech therapy,16:20,F,2027/6/19,intellectual,2019/3/10,2025/12/14,may,2027,afternoon,9,1,0,1,22.07,0,26.5,0,1,1,no_rain,mild
+APT-004073,PAT-004073,psychotherapy,14:40,M,2027/6/22,intellectual,2023/5/7,2026/1/11,may,2027,afternoon,5,1,0,1,18.01,1,20.1,4.8,1,1,moderate,cold
+APT-038071,PAT-038071,speech therapy,14:40,F,2027/6/30,intellectual,2025/4/29,2025/10/6,may,2027,afternoon,3,1,0,1,16.55,0,21.9,0,1,1,no_rain,cold
+APT-026092,PAT-026092,psychotherapy,10:20,M,2027/7/6,intellectual,2017/6/22,2026/10/27,may,2027,morning,11,1,0,1,17.25,0,21.1,0,1,1,no_rain,cold
+APT-014572,PAT-014572,psychotherapy,16:20,M,2027/7/13,intellectual,2021/11/1,2025/12/22,may,2027,afternoon,7,1,0,1,16.2,0.01,22.8,0.2,1,1,no_rain,mild
+APT-027495,PAT-027495,physiotherapy,13:20,M,2027/7/19,intellectual,2022/9/1,2025/10/13,june,2027,afternoon,6,1,0,1,19.13,0.01,25.1,0.2,1,1,no_rain,mild
+APT-001562,PAT-001562,speech therapy,16:20,M,2027/7/25,intellectual,2018/5/13,2026/10/25,june,2027,afternoon,10,1,0,1,17.85,0.27,20.7,1,1,1,no_rain,cold
+APT-001578,PAT-001578,physiotherapy,9:20,F,2027/7/25,motor,1963/11/28,2026/4/26,june,2027,morning,65,0,1,1,17.85,0.27,20.7,1,1,1,no_rain,cold
+APT-022411,PAT-022411,occupational therapy,14:00,F,2026/8/8,motor,1955/11/7,2025/3/29,june,2026,afternoon,72,0,1,1,17.28,0.06,20.3,0.6,1,1,no_rain,cold
+APT-008618,PAT-008618,psychotherapy,14:40,M,2026/8/16,intellectual,2018/6/8,2023/11/3,june,2026,afternoon,9,1,0,1,12.73,0,18.2,0,1,1,no_rain,cold
+APT-040235,PAT-040235,speech therapy,14:40,M,2026/8/28,intellectual,2021/10/22,2024/9/8,july,2026,afternoon,6,1,0,1,17.32,0,22.6,0,1,1,no_rain,mild
+APT-028727,PAT-028727,psychotherapy,16:20,F,2026/9/4,motor,1959/8/31,2024/9/29,july,2026,afternoon,68,0,1,1,13.77,0,18.5,0,1,1,no_rain,cold
+APT-022340,PAT-022340,psychotherapy,13:20,M,2026/9/7,intellectual,2023/1/26,2025/3/28,july,2026,afternoon,5,1,0,1,14.59,0,20.2,0,1,1,no_rain,cold
+APT-010900,PAT-010900,physiotherapy,17:40,F,2026/9/14,motor,1968/5/15,2025/5/3,july,2026,afternoon,59,0,0,0,9.56,0,14.4,0,1,1,no_rain,heavy_cold
+APT-027201,PAT-027201,speech therapy,13:20,M,2026/9/18,intellectual,2017/2/14,2025/11/8,aug,2026,afternoon,10,1,0,1,15.8,0,18.5,0,1,1,no_rain,cold
+APT-025758,PAT-025758,psychotherapy,15:20,M,2026/10/6,intellectual,2020/7/19,2023/12/22,aug,2026,afternoon,7,1,0,1,19.94,0,25.6,0,1,1,no_rain,mild
+APT-033586,PAT-033586,speech therapy,15:20,M,2026/11/2,intellectual,2022/5/7,2025/1/11,sept,2026,afternoon,5,1,0,1,16.66,0,18.1,0,1,1,no_rain,cold
+APT-016613,PAT-016613,speech therapy,14:00,M,2027/1/12,intellectual,2019/6/16,2025/11/16,nov,2027,afternoon,8,1,0,1,24.14,0.72,28.3,7.8,1,1,moderate,warm

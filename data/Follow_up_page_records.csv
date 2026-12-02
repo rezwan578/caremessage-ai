@@ -1,0 +1,29 @@
+appointment_id,demo_patient_id,specialty,appointment_time,gender,appointment_date,disability,date_of_birth,entry_service_date,appointment_month,appointment_year,appointment_shift,age,under_12_years_old,over_60_years_old,patient_needs_companion,average_temp_day,average_rain_day,max_temp_day,max_rain_day,rainy_day_before,storm_day_before,rain_intensity,heat_intensity
+APT-033535FU,PAT-033535,physiotherapy,14:00,M,2026/2/16,motor,2002/2/16,2025/6/15,feb,2026,afternoon,25,0,0,0,24.35,0,29,0,1,1,no_rain,warm
+APT-023906FU,PAT-023906,psychotherapy,16:20,F,2026/2/21,motor,1959/7/14,2024/8/12,feb,2026,afternoon,68,0,1,1,25.62,0,30,0,1,1,no_rain,warm
+APT-048589FU,PAT-048589,occupational therapy,14:00,M,2026/3/2,intellectual,2018/4/21,2023/9/16,mar,2026,afternoon,9,1,0,1,25.12,0.91,29.8,12.4,1,1,heavy,warm
+APT-048240FU,PAT-048240,occupational therapy,15:20,M,2026/3/3,intellectual,2018/2/25,2024/8/12,mar,2026,afternoon,9,1,0,1,24.82,0.04,29,0.6,1,1,no_rain,warm
+APT-004139FU,PAT-004139,occupational therapy,16:20,M,2026/4/5,intellectual,2021/4/9,2025/3/10,april,2026,afternoon,6,1,0,1,22.03,0.36,25.6,2.4,1,1,weak,mild
+APT-002985FU,PAT-002985,physiotherapy,14:40,M,2026/4/6,motor,1959/10/9,2025/2/3,april,2026,afternoon,68,0,1,1,21.7,0.33,25.5,3.8,1,1,moderate,mild
+APT-001909FU,PAT-001909,physiotherapy,15:20,M,2026/4/7,motor,1979/1/23,2025/6/30,april,2026,afternoon,48,0,0,0,22.6,0.28,26.2,2.2,1,1,weak,mild
+APT-000683FU,PAT-000683,psychotherapy,14:00,F,2026/4/8,intellectual,2024/3/12,2024/8/19,april,2026,afternoon,3,1,0,1,23.13,0,27.9,0,1,1,no_rain,warm
+APT-040693FU,PAT-040693,psychotherapy,16:20,F,2026/4/11,motor,1959/7/14,2024/8/12,april,2026,afternoon,68,0,1,1,23.77,0,25.6,0,1,1,no_rain,mild
+APT-037283FU,PAT-037283,occupational therapy,13:20,M,2026/4/13,intellectual,2021/7/15,2024/8/26,april,2026,afternoon,6,1,0,1,22.33,0,24.7,0,1,1,no_rain,mild
+APT-029138FU,PAT-029138,physiotherapy,14:00,M,2026/4/18,motor,1964/10/11,2025/6/30,april,2026,afternoon,63,0,1,1,21.5,0.23,24.7,2,1,1,weak,mild
+APT-026152FU,PAT-026152,occupational therapy,14:40,M,2026/4/19,intellectual,2015/5/31,2025/7/7,april,2026,afternoon,12,1,0,1,21.61,0.32,24.6,7.6,1,1,moderate,mild
+APT-012948FU,PAT-012948,physiotherapy,14:00,M,2026/4/27,motor,2002/2/16,2025/6/15,april,2026,afternoon,25,0,0,0,19.67,0,23.9,0,1,1,no_rain,mild
+APT-011326FU,PAT-011326,physiotherapy,14:40,F,2026/4/28,motor,1988/4/8,2020/2/11,april,2026,afternoon,39,0,0,0,20,0,24,0,1,1,no_rain,mild
+APT-009959FU,PAT-009959,speech therapy,16:20,F,2026/5/2,intellectual,2018/1/21,2024/10/27,may,2026,afternoon,9,1,0,1,22.07,0,26.5,0,1,1,no_rain,mild
+APT-004073FU,PAT-004073,psychotherapy,14:40,M,2026/5/5,intellectual,2022/3/20,2024/11/24,may,2026,afternoon,5,1,0,1,18.01,1,20.1,4.8,1,1,moderate,cold
+APT-038071FU,PAT-038071,speech therapy,14:40,F,2026/5/13,intellectual,2024/3/12,2024/8/19,may,2026,afternoon,3,1,0,1,16.55,0,21.9,0,1,1,no_rain,cold
+APT-026092FU,PAT-026092,psychotherapy,10:20,M,2026/5/19,intellectual,2016/5/5,2025/9/9,may,2026,morning,11,1,0,1,17.25,0,21.1,0,1,1,no_rain,cold
+APT-014572FU,PAT-014572,psychotherapy,16:20,M,2026/5/26,intellectual,2020/9/14,2024/11/4,may,2026,afternoon,7,1,0,1,16.2,0.01,22.8,0.2,1,1,no_rain,mild
+APT-027495FU,PAT-027495,physiotherapy,13:20,M,2026/6/1,intellectual,2021/7/15,2024/8/26,june,2026,afternoon,6,1,0,1,19.13,0.01,25.1,0.2,1,1,no_rain,mild
+APT-001562FU,PAT-001562,speech therapy,16:20,M,2026/6/7,intellectual,2017/3/26,2025/9/7,june,2026,afternoon,10,1,0,1,17.85,0.27,20.7,1,1,1,no_rain,cold
+APT-001578FU,PAT-001578,physiotherapy,9:20,F,2026/6/7,motor,1962/10/11,2025/3/9,june,2026,morning,65,0,1,1,17.85,0.27,20.7,1,1,1,no_rain,cold
+APT-022411FU,PAT-022411,occupational therapy,14:00,F,2026/6/21,motor,1955/9/20,2025/2/9,june,2026,afternoon,72,0,1,1,17.28,0.06,20.3,0.6,1,1,no_rain,cold
+APT-008618FU,PAT-008618,psychotherapy,14:40,M,2026/6/29,intellectual,2018/4/21,2023/9/16,june,2026,afternoon,9,1,0,1,12.73,0,18.2,0,1,1,no_rain,cold
+APT-040235FU,PAT-040235,speech therapy,14:40,M,2026/7/11,intellectual,2021/9/4,2024/7/22,july,2026,afternoon,6,1,0,1,17.32,0,22.6,0,1,1,no_rain,mild
+APT-028727FU,PAT-028727,psychotherapy,16:20,F,2026/7/18,motor,1959/7/14,2024/8/12,july,2026,afternoon,68,0,1,1,13.77,0,18.5,0,1,1,no_rain,cold
+APT-022340FU,PAT-022340,psychotherapy,13:20,M,2026/7/21,intellectual,2022/12/9,2025/2/8,july,2026,afternoon,5,1,0,1,14.59,0,20.2,0,1,1,no_rain,cold
+APT-010900FU,PAT-010900,physiotherapy,17:40,F,2026/7/28,motor,1968/3/28,2025/3/16,july,2026,afternoon,59,0,0,0,9.56,0,14.4,0,1,1,no_rain,heavy_cold
