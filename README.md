@@ -64,7 +64,7 @@ The reminder-generation pipeline connects explainable machine learning to genera
 | Age or gender | Use a neutral reminder rather than personalising based on demographic predictors. |
 | Other or no eligible positive contributor | Default to a supportive reminder that makes confirmation and rearrangement easy. |
 
-The communication focus is combined with the appointment specialty, date and time in the Gemini prompt. The external API does not receive the patient identifier, date of birth, numerical risk score, raw top-feature value or full appointment record. Personalisation is based on a derived communication strategy, not the patient's identity.
+The communication focus is combined with the appointment specialty, date and time to construct the Gemini prompt. Patient identifiers, dates of birth, numerical risk scores, feature contribution magnitudes and full appointment records are not transmitted to the external API. Model-derived risk contributors are translated into supportive communication instructions rather than directly included as predictive explanations. Personalisation is therefore guided by appointment context and model-derived insights rather than patient identity.
 
 For example, a long waiting period leads to a reminder asking whether the appointment still suits the patient because it was booked some time ago. It does not need to reveal the estimated no-show probability or the numerical waiting-period value.
 
